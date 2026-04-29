@@ -1,0 +1,409 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<title>Test Plan for VWO</title>
+<style>
+  body { font-family: Arial, sans-serif; line-height: 1.6; }
+  h1 { color: #2e74b5; font-size: 24pt; }
+  h2 { color: #2e74b5; font-size: 18pt; }
+  h3 { color: #1f4d78; font-size: 14pt; }
+  hr { border: 0; border-bottom: 1px solid #ccc; }
+  ul { list-style-type: disc; margin-bottom: 10px; }
+  li { margin-bottom: 5px; }
+  p { margin-bottom: 10px; }
+</style>
+</head>
+<body>
+
+<h1>Test Plan for VWO – Digital Experience Optimization Platform</h1>
+<p><strong>Created by:</strong> QA Team</p>
+
+<hr>
+
+<h2>1. Objective</h2>
+<p>This document outlines the test plan for the <strong>VWO – Digital Experience Optimization Platform</strong>. The objective is to ensure that all core features, integrations, and performance metrics work as expected for the target audience, which includes <strong>CRO Specialists, Product Managers, UX Designers, Digital Marketers, Data Analysts, and Secondary Users like Engineering teams, Business stakeholders, and Executive leadership</strong>.</p>
+
+<hr>
+
+<h2>2. Scope</h2>
+<p>The scope of this test plan includes:</p>
+
+<p><strong>Features to be tested:</strong></p>
+<ul>
+<li>Experimentation (A/B Testing, Split URL Testing, Multivariate Testing, Scheduling, SmartStats reporting)</li>
+<li>Behavioral Insights (Heatmaps, Session recordings, Funnel analytics, On-page surveys)</li>
+<li>Personalization (Real-time targeting, Audience segmentation, Dynamic content)</li>
+<li>Program Management (Experiment backlog, Kanban workflow, Collaboration tools)</li>
+<li>Integrations (Analytics, CRM, Commerce, Data platforms)</li>
+<li>Client SDKs (Web JavaScript snippet, Mobile SDKs functionality if applicable)</li>
+</ul>
+
+<p><strong>Types of testing:</strong></p>
+<ul>
+<li>Manual Testing</li>
+<li>Automated Testing</li>
+<li>Performance Testing (Dashboard &lt; 2s, Experiment Delivery &lt; ms)</li>
+<li>Accessibility Testing</li>
+<li>Security Testing (Authentication, SSO, RBAC, Data Encryption)</li>
+</ul>
+
+<p><strong>Environments:</strong></p>
+<p>Testing across different browsers (Chrome, Firefox, Edge, Safari), operating systems (Windows, macOS, Linux), and device types (Desktop, Laptop, Tablet, Smartphone).</p>
+
+<p><strong>Evaluation Criteria:</strong></p>
+<ul>
+<li>Number of defects found</li>
+<li>Time taken to complete testing</li>
+<li>Adherence to performance SLAs (99.9% uptime, &lt;2s load times)</li>
+<li>User satisfaction ratings</li>
+</ul>
+
+<p><strong>Team Roles and Responsibilities:</strong></p>
+<ul>
+<li>Test Lead</li>
+<li>Testers</li>
+<li>Developers</li>
+<li>Stakeholders</li>
+</ul>
+
+<hr>
+
+<h2>3. Inclusions</h2>
+
+<h3>Introduction</h3>
+<p>Overview of the test plan for VWO, including its <strong>purpose to ensure reliability of the SaaS platform, scope covering core DXO modules, and goals to maintain high availability and real-time experimentation</strong>.</p>
+
+<h3>Test Objectives</h3>
+<ul>
+<li>Identify defects in the application and experimentation engine.</li>
+<li>Improve user experience for dashboard and WYSIWYG editors.</li>
+<li>Ensure the system performs efficiently under expected load (millions of visitor events per day).</li>
+<li>Validate that all core functionalities (A/B testing, targeting, analytics tracking) work as expected.</li>
+</ul>
+
+<hr>
+
+<h2>4. Exclusions</h2>
+<p>List any features or components that are <strong>out of scope</strong> for this test plan.</p>
+
+<p>Examples:</p>
+<ul>
+<li>Third-party integrations not natively supported or controlled by the application team.</li>
+<li>Future features planned for later releases (e.g., AI-driven experiment suggestions, Predictive analytics).</li>
+<li>Beta or experimental modules not yet released to production.</li>
+</ul>
+
+<hr>
+
+<h2>5. Test Environments</h2>
+
+<p><strong>Operating Systems:</strong></p>
+<ul>
+<li>Windows 10</li>
+<li>macOS</li>
+<li>Linux</li>
+</ul>
+
+<p><strong>Browsers:</strong></p>
+<ul>
+<li>Google Chrome</li>
+<li>Mozilla Firefox</li>
+<li>Microsoft Edge</li>
+<li>Safari</li>
+</ul>
+
+<p><strong>Devices:</strong></p>
+<ul>
+<li>Desktop computers</li>
+<li>Laptops</li>
+<li>Tablets</li>
+<li>Smartphones</li>
+</ul>
+
+<p><strong>Network Connectivity:</strong></p>
+<ul>
+<li>Wi-Fi</li>
+<li>Cellular networks</li>
+<li>Wired connections</li>
+</ul>
+
+<p><strong>Hardware/Software Requirements:</strong></p>
+<ul>
+<li>Minimum processor requirements</li>
+<li>Memory requirements</li>
+<li>Storage capacity requirements</li>
+</ul>
+
+<p><strong>Security Protocols:</strong></p>
+<ul>
+<li>Password authentication</li>
+<li>SSO support</li>
+<li>Two-factor authentication (2FA)</li>
+<li>TLS encryption in transit and at rest</li>
+</ul>
+
+<p><strong>Access Permissions:</strong></p>
+<p>Roles assigned to team members such as:</p>
+<ul>
+<li>Testers</li>
+<li>Developers</li>
+<li>Stakeholders</li>
+<li>Administrators</li>
+</ul>
+
+<hr>
+
+<h2>6. Defect Reporting Procedure</h2>
+
+<p><strong>Criteria for Identifying Defects:</strong></p>
+<ul>
+<li>Deviation from requirements</li>
+<li>User experience issues in visual editors or dashboards</li>
+<li>Technical errors, high latency, or crashes</li>
+<li>Data inaccuracies in analytics or SmartStats</li>
+</ul>
+
+<p><strong>Steps for Reporting Defects:</strong></p>
+<ol>
+<li>Use the designated defect template.</li>
+<li>Provide detailed reproduction steps.</li>
+<li>Attach screenshots or logs where necessary (e.g., console logs from the web SDK).</li>
+</ol>
+
+<p><strong>Triage and Prioritization:</strong></p>
+<ul>
+<li>Assign severity levels (Critical, High, Medium, Low).</li>
+<li>Assign priority levels.</li>
+<li>Allocate defects to the appropriate team members.</li>
+</ul>
+
+<p><strong>Tracking Tools:</strong></p>
+<ul>
+<li>Defect tracking software (e.g., JIRA) or project management tools.</li>
+</ul>
+
+<p><strong>Roles and Responsibilities:</strong></p>
+<ul>
+<li>Testers log defects.</li>
+<li>Developers fix defects.</li>
+<li>Test Lead reviews and prioritizes.</li>
+</ul>
+
+<p><strong>Communication Channels:</strong></p>
+<ul>
+<li>Daily stand-ups</li>
+<li>Status emails</li>
+<li>Project dashboards</li>
+</ul>
+
+<p><strong>Metrics:</strong></p>
+<ul>
+<li>Number of defects found</li>
+<li>Time taken to resolve defects</li>
+<li>Percentage of defects fixed</li>
+</ul>
+
+<hr>
+
+<h2>7. Test Strategy</h2>
+
+<h3>Step 1: Test Scenarios and Test Cases Creation</h3>
+
+<p><strong>Techniques Used:</strong></p>
+<ul>
+<li>Equivalence Class Partitioning (for audience segmentation)</li>
+<li>Boundary Value Analysis (for scheduling and numeric inputs)</li>
+<li>Decision Table Testing (for personalization and targeting rules)</li>
+<li>State Transition Testing (for kanban workflows and experiment states)</li>
+<li>Use Case Testing</li>
+</ul>
+
+<p><strong>Additional Methods:</strong></p>
+<ul>
+<li>Error Guessing</li>
+<li>Exploratory Testing</li>
+<li>API Testing (REST APIs, Webhooks, Event ingestion APIs)</li>
+</ul>
+
+<hr>
+
+<h3>Step 2: Testing Procedure</h3>
+
+<p><strong>Smoke Testing:</strong><br>
+To verify that critical functionalities (login, basic event ingestion, dashboard loading) work before detailed testing begins.</p>
+
+<p><strong>In-Depth Testing:</strong><br>
+Execution of detailed test cases after the build passes Smoke Testing.</p>
+
+<p><strong>Multiple Environments:</strong><br>
+Testing simultaneously across supported browsers, OS, and devices.</p>
+
+<p><strong>Defect Reporting:</strong><br>
+Logging defects in the tracking tool and sharing daily status updates.</p>
+
+<p><strong>Types of Testing:</strong></p>
+<ul>
+<li>Smoke Testing</li>
+<li>Sanity Testing</li>
+<li>Regression Testing</li>
+<li>Retesting</li>
+<li>Usability Testing</li>
+<li>Functionality Testing</li>
+<li>UI Testing</li>
+<li>Security Testing</li>
+</ul>
+
+<hr>
+
+<h3>Step 3: Best Practices</h3>
+
+<p><strong>Context Driven Testing:</strong><br>
+Testing based on the application context and user scenarios (e.g., marketer setting up an A/B test).</p>
+
+<p><strong>Shift Left Testing:</strong><br>
+Starting testing activities early in the development lifecycle.</p>
+
+<p><strong>Exploratory Testing:</strong><br>
+Testing beyond predefined test cases to uncover hidden defects.</p>
+
+<p><strong>End-to-End Flow Testing:</strong><br>
+Simulating real user journeys through the application, from SDK integration to experiment execution and reporting.</p>
+
+<hr>
+
+<h2>8. Test Schedule</h2>
+
+<p><strong>Tasks and Estimated Time Duration:</strong></p>
+<ul>
+<li>Test Plan Creation</li>
+<li>Test Scenario Creation</li>
+<li>Test Case Creation</li>
+<li>Test Case Execution</li>
+<li>Test Summary Report Submission</li>
+</ul>
+
+<p><strong>Timeline:</strong><br>
+Start Date: [TBD]<br>
+End Date: [TBD]</p>
+
+<hr>
+
+<h2>9. Test Deliverables</h2>
+
+<p><strong>Deliverables include:</strong></p>
+<ul>
+<li>Test Plan Document</li>
+<li>Test Scenarios</li>
+<li>Test Cases</li>
+<li>Defect Reports</li>
+<li>Test Execution Reports</li>
+<li>Test Summary Reports</li>
+</ul>
+
+<p><strong>Entry and Exit Criteria:</strong><br>
+Defined for each phase of the Software Testing Life Cycle (STLC).</p>
+
+<hr>
+
+<h2>10. Entry and Exit Criteria</h2>
+
+<h3>Requirement Analysis</h3>
+
+<p><strong>Entry Criteria:</strong></p>
+<ul>
+<li>Receiving Requirements Documents (e.g., VWO PRD).</li>
+</ul>
+
+<p><strong>Exit Criteria:</strong></p>
+<ul>
+<li>Requirements understood and clarified.</li>
+</ul>
+
+<hr>
+
+<h3>Test Execution</h3>
+
+<p><strong>Entry Criteria:</strong></p>
+<ul>
+<li>Approved Test Scenarios and Test Cases.</li>
+<li>Application build ready for testing (in Staging or QA environment).</li>
+</ul>
+
+<p><strong>Exit Criteria:</strong></p>
+<ul>
+<li>Test Case Reports completed.</li>
+<li>Defect Reports documented.</li>
+</ul>
+
+<hr>
+
+<h3>Test Closure</h3>
+
+<p><strong>Entry Criteria:</strong></p>
+<ul>
+<li>Test Case Reports available.</li>
+<li>Defect Reports available.</li>
+</ul>
+
+<p><strong>Exit Criteria:</strong></p>
+<ul>
+<li>Test Summary Reports prepared and shared.</li>
+</ul>
+
+<hr>
+
+<h2>11. Tools</h2>
+
+<p><strong>List of Tools:</strong></p>
+<ul>
+<li>JIRA – Bug Tracking Tool</li>
+<li>Mind Map Tool</li>
+<li>Snipping Tool / Screenshot Tool</li>
+<li>Microsoft Word / Google Docs</li>
+<li>Microsoft Excel / Google Sheets</li>
+<li>API Testing Tools (Postman/RestAssured)</li>
+<li>Load Testing Tools (JMeter/K6)</li>
+</ul>
+
+<hr>
+
+<h2>12. Risks and Mitigations</h2>
+
+<p><strong>Possible Risks:</strong></p>
+<ul>
+<li>High traffic and event ingestion bottlenecks during load testing.</li>
+<li>Non-availability of a key resource.</li>
+<li>Staging environment instability.</li>
+<li>Limited time available for testing complex multivariate experiments.</li>
+</ul>
+
+<p><strong>Mitigations:</strong></p>
+<ul>
+<li>Mocking high-traffic data for backend testing.</li>
+<li>Backup resource planning.</li>
+<li>Working on parallel tasks when blocked.</li>
+<li>Dynamically allocating additional resources if required.</li>
+</ul>
+
+<hr>
+
+<h2>13. Approvals</h2>
+
+<p><strong>Documents for Client Approval:</strong></p>
+<ul>
+<li>Test Plan</li>
+<li>Test Scenarios</li>
+<li>Test Cases</li>
+<li>Test Reports</li>
+</ul>
+
+<hr>
+
+<p><strong>Approved By:</strong> ___________________________</p>
+
+<p><strong>Date:</strong> ___________________________</p>
+
+</body>
+</html>
