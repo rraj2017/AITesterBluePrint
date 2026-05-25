@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-blue-100 via-indigo-100 to-purple-100 dark:from-slate-950 dark:via-indigo-950/40 dark:to-slate-950 text-gray-900 dark:text-gray-100 min-h-screen bg-fixed transition-colors duration-500;
+  }
+}
+
+/* Custom scrollbar for columns */
+.kanban-column::-webkit-scrollbar {
+  width: 6px;
+}
+.kanban-column::-webkit-scrollbar-track {
+  background: transparent;
+}
+.kanban-column::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-gray-700 rounded-full;
+}
+.kanban-column:hover::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 dark:bg-gray-600;
+}
